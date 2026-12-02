@@ -925,3 +925,33 @@ img {
         font-family: "Comic Neue", cursive, sans-serif;
     }
 }
+/* Menu page accessibility link */
+.skip-link {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1001;
+    padding: 8px 12px;
+    background-color: #F3EDE3;
+    color: #12372d;
+}
+
+.skip-link:not(:focus) {
+    clip-path: inset(50%);
+}
+
+/* Menu page footer */
+.menu-content + footer {
+    padding: 20px 16px;
+    background-color: #12372d;
+    color: #F3EDE3;
+    text-align: center;
+}
+
+.menu-content + footer p {
+    margin: 4px 0;
+}
+
+.menu-content + footer a {
+    color: inherit;
+}
