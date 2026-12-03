@@ -31,32 +31,56 @@
     <main class="contact-content">
         <h1>Contact Us</h1>
 
-        <section>
-            <h2>Visit Us</h2>
-            <address>
-                5757 Ranchester Dr, Suite 1700<br>
-                Houston, TX 77036
-            </address>
-            <p> Located at the corner of Harwin and Ranchester</p>
-            <p>
-               <a class="btn"
-   href="https://www.google.com/maps/dir/?api=1&amp;destination=Texas+Hamburger+Palace%2C+5757+Ranchester+Dr%2C+Houston%2C+TX+77036"
-   target="_blank"
-   rel="noopener">
-    Get Directions
-</a>
-            </p>
-        </section>
 
+<section>
+    <h2>Visit Us</h2>
 
-        <section>
-        
-    <h2>Takeout and Catering</h2>
+    <address>
+        5757 Ranchester Dr, Suite 1700<br>
+        Houston, TX 77036
+    </address>
+
+    <p>Located at the corner of Harwin and Ranchester</p>
+
     <p>
-        To place a takeout order or ask about catering for your event,
-        call <a href="tel:+17139815151">(713) 981-5151</a>.
+        <a class="btn"
+           href="https://www.google.com/maps/dir/?api=1&amp;destination=Texas+Hamburger+Palace%2C+5757+Ranchester+Dr%2C+Houston%2C+TX+77036"
+           target="_blank"
+           rel="noopener">
+            Get Directions
+        </a>
+    </p>
+
+    <iframe
+        src="https://maps.google.com/maps?q=5757%20Ranchester%20Dr%20Houston%20TX%2077036&amp;output=embed"
+        width="100%"
+        height="300"
+        title="Texas Hamburger Palace Location"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+</section>
+
+        
+<section>
+    <h2>Takeout and Catering</h2>
+
+    <p>Enjoy your favorite burgers at home or let us
+       cater your next event!</p>
+
+    <p>
+        <a class="btn" href="tel:+17139815151">
+            Call to Order: (713) 981-5151
+        </a>
+    </p>
+
+    <p>
+        <a class="btn" href="menu.html">
+            View Our Menu
+        </a>
     </p>
 </section>
+
 <section>
     <h2 id="hours-heading">Hours of Operation</h2>
     <table aria-labelledby="hours-heading">
@@ -82,6 +106,99 @@
                 </tbody>
             </table>
         </section>
+        
+<section class="contact-form">
+    <h2>Get in Touch With Us</h2>
+
+    <p>Have a question, suggestion, or feedback?
+       We'd love to hear from you!</p>
+
+    <form method="post">
+
+        <p>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Enter your full name"
+                   autocomplete="name" required>
+        </p>
+
+        <p>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email"
+                   autocomplete="email" required>
+        </p>
+
+        <p>
+            <label for="phone">Phone Number (Optional):</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="(000) 000-0000"
+                   autocomplete="tel">
+        </p>
+
+        <p>
+            <label for="subject">Subject:</label>
+            <select id="subject" name="subject" required>
+                <option value="">Select a subject</option>
+                <option value="general">General Inquiry</option>
+                <option value="order">Order Inquiry</option>
+                <option value="catering">Catering Inquiry</option>
+                <option value="feedback">Customer Feedback</option>
+                <option value="other">Other</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message"
+                      rows="5"
+                      placeholder="How can we help you?"
+                      required></textarea>
+        </p>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+</section>
+
+<section class="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+        <summary>How can I place a takeout order?</summary>
+        <p>Call us at
+            <a href="tel:+17139815151">(713) 981-5151</a>
+            to place your order.
+        </p>
+    </details>
+
+    <details>
+        <summary>Do you offer catering?</summary>
+        <p>Please call us for more information about
+           catering options for your next event.</p>
+    </details>
+
+    <details>
+        <summary>Are you open on Sundays?</summary>
+        <p>No, we are closed on Sundays.</p>
+    </details>
+
+    <details>
+        <summary>Where are you located?</summary>
+        <p>5757 Ranchester Dr, Suite 1700,
+           Houston, TX 77036.</p>
+    </details>
+
+    <details>
+        <summary>Where can I view your menu?</summary>
+        <p>Visit our <a href="menu.html">Menu page</a>
+           to explore our delicious food options.</p>
+    </details>
+
+</section>
+
     </main>
     <script>
 
