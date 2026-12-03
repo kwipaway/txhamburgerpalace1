@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="styles.css">
 
 
-
     <meta name = "description" content = "burger places in houston, Texas Hamburger Palace, 5757 Ranchester 
     Houston, Texas 77036, burger places in texas, where to eat, good restaurants" >
 
@@ -16,7 +15,6 @@
 </head>
 <body>
       
-
         <section class = "top-nav"> 
             <header>
                 <span class=" red-letter">T</span>exas
@@ -39,66 +37,134 @@
     </nav>
     </section>
 
-    <section class = "body">
-        <div class="home-content">
-        <div class="home-text">
-            <h1> Fresh, Quality, Value and Delicious. </h1>
-            <p>Thank you for dining with us.</p>
-        </div>
-
-     <div class ="home-image">
-     <img src="images/restaurant.png" alt="inside" height="500" >
+        <section class="hero">
+        <div class="hero-box">
+            <p class="eyebrow">A Houston Original</p>
+            <h1>Big flavor.<br><span>Texas heart.</span></h1>
+            <p class="hero-text">
+                Handcrafted burgers, fresh-cut fries, and the kind of welcome
+                that keeps you coming back.
+            </p>
      
-
-     <div class="btns">
+        <div class="btns">
         <a class="btn" href="menu.html">See the menu</a>
         <a class="btn" href="contactus.html">Find us</a>
      </div>
-     </div>
-    </section>
-
-    <section class=" services">
-        <div class="home-text">
-            <h2> Services provided </h2>
-            <p>takeout orders available</p>
-            <p>catering available</p>
+        <p class="hero-services">Takeout orders available &bull; Catering available</p>
         </div>
-
     </section>
 
-            <script>
-    window.difyChatbotConfig = {
-    token: 'FhELITUYNhu3buIr',
-    baseUrl: 'https://udify.app',
-    inputs: {
-        // You can define the inputs from the Start node here
-        // key is the variable name
-        // e.g.
-        // name: "NAME"
-    },
-    systemVariables: {
-        // user_id: 'YOU CAN DEFINE USER ID HERE',
-        // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
-    },
-    userVariables: {
-        // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
-        // name: 'YOU CAN DEFINE USER NAME HERE',
-    },
-    }
-    </script>
-    <script
-    src="https://udify.app/embed.min.js"
-    id="FhELITUYNhu3buIr"
-    defer>
-    </script>
-    <style>
-    #dify-chatbot-bubble-button {
-        background-color: #1C64F2 !important;
-    }
-    #dify-chatbot-bubble-window {
-        width: 24rem !important;
-        height: 40rem !important;
-    }
-    </style>
+
+
+  <script>
+ window.difyChatbotConfig = {
+ token: 'uaQvkNpcrf9Kbug1',
+ baseUrl: 'https://udify.app',
+ inputs: {
+    // You can define the inputs from the Start node here
+    // key is the variable name
+    // e.g.
+    // name: "NAME"
+ },
+ systemVariables: {
+    // user_id: 'YOU CAN DEFINE USER ID HERE',
+    // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
+ },
+ userVariables: {
+    // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
+    // name: 'YOU CAN DEFINE USER NAME HERE',
+ },
+ }
+</script>
+<script
+ src="https://udify.app/embed.min.js"
+ id="uaQvkNpcrf9Kbug1"
+ defer>
+</script>
+<style>
+ #dify-chatbot-bubble-button {
+    background-color: #1C64F2 !important;
+ }
+ #dify-chatbot-bubble-window {
+    width: 24rem !important;
+    height: 40rem !important;
+ }
+</style>
+
+<style>
+.hero {
+  min-height: calc(105vh - 80px);
+  display: flex;
+  align-items: center;
+  padding: 40px 11%;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 25, 20, 0.95) 0%,
+    rgba(10, 25, 20, 0.8) 35%,
+    rgba(10, 25, 20, 0.3) 70%,
+    rgba(10, 25, 20, 0) 100%
+  );
+}
+
+.hero-box {
+  max-width: 640px;
+  color: #f5ece0;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #B44343;
+}
+.eyebrow::before {
+  content: "";
+  width: 36px;
+  height: 2px;
+  background: #B44343;
+}
+
+.hero-box h1 {
+  margin: 0 0 20px;
+  font-family: 'Rye', serif;
+  font-size: 64px;
+  font-weight: 1000;
+  line-height: 1.05;
+  color: #F5E6C8;
+}
+.hero-box h1 span { color: #B44343; }
+
+.hero-text {
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0 0 28px;
+  color: #F5E6C8;
+
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-services {
+  margin: 24px 0 0;
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 20px; }
+  .hero-box h1 { font-size: 44px; }
+}
+</style>
+
 </body>
 </html>
